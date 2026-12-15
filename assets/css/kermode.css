@@ -1,0 +1,6 @@
+/* Kermode Games overrides */
+.btn-primary{--bs-btn-color:#12160f;--bs-btn-hover-color:#12160f;--bs-btn-active-color:#12160f;--bs-btn-disabled-color:#12160f;color:#12160f}
+.navbar-brand img{height:36px;width:auto;margin-right:.6rem;vertical-align:middle}
+.hero-logo{display:block;width:min(520px,78vw);height:auto;margin:0 auto 2rem}
+.game-logo-panel{background:#f6f3ea;border-radius:1rem;padding:1.25rem;margin-bottom:1.5rem}
+.game-logo-panel img{display:block;width:100%;height:auto}
